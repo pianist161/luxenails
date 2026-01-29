@@ -1,0 +1,65 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  
+  body {
+    @apply bg-cream-50 text-charcoal-800 antialiased;
+  }
+  
+  ::selection {
+    @apply bg-nude-300 text-charcoal-900;
+  }
+}
+
+@layer components {
+  .container-narrow {
+    @apply mx-auto max-w-5xl px-6 lg:px-8;
+  }
+  
+  .container-wide {
+    @apply mx-auto max-w-7xl px-6 lg:px-8;
+  }
+  
+  .section-padding {
+    @apply py-20 md:py-28 lg:py-32;
+  }
+  
+  .heading-display {
+    @apply font-display text-display-lg md:text-display-xl text-charcoal-900 tracking-tight;
+  }
+  
+  .heading-section {
+    @apply font-display text-display-sm md:text-display-md text-charcoal-900;
+  }
+  
+  .text-body {
+    @apply text-base md:text-lg text-charcoal-600 leading-relaxed;
+  }
+  
+  .text-body-sm {
+    @apply text-sm md:text-base text-charcoal-500 leading-relaxed;
+  }
+}
+
+@layer utilities {
+  .animate-delay-100 {
+    animation-delay: 100ms;
+  }
+  
+  .animate-delay-200 {
+    animation-delay: 200ms;
+  }
+  
+  .animate-delay-300 {
+    animation-delay: 300ms;
+  }
+  
+  .animate-delay-400 {
+    animation-delay: 400ms;
+  }
+}
